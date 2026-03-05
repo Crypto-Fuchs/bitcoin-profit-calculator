@@ -11,3 +11,7 @@ These tools help investors calculate:
 Live version of the tools:
 
 https://crypto-fuchs.de
+
+## Bitcoin Profit Calculator
+
+![Bitcoin Calculator](krypto-gewinn-rechner.png)
